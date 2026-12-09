@@ -1,7 +1,7 @@
 # Final Project: Self-Balancing Robot (ESP32-S3 + MPU-6500)
 
 > **Kelompok:** [28]  
-> **Mata Kuliah / Praktikum:** Sistem Tertanam — Lab B401
+> **Praktikum:** Sistem Mikroprosesor dan Sistem Tertanam — Lab B401
 
 ## 1. Identitas Kelompok
 | No | Nama Lengkap | NRP |
@@ -20,18 +20,18 @@ Self-Balancing Robot adalah sistem robot beroda dua (*inverted pendulum*) yang s
 
 ---
 
-## 3. Spesifikasi Hardware & Bill of Materials (BOM)
-| No | Komponen | Spesifikasi | Jumlah | Harga (Rp) |
+## 3. Spesifikasi Hardware 
+| No | Komponen | Spesifikasi | Jumlah | 
 | :-: | :--- | :--- | :-: | --: |
-| 1 | Mikrokontroler | ESP32-S3 DevKitC-1 (44-pin) | 1 | [Isi] |
-| 2 | Sensor IMU | MPU-6500 (I2C, `WHO_AM_I = 0x70`) | 1 | [Isi] |
-| 3 | Motor Driver | L298N Dual H-Bridge | 1 | [Isi] |
-| 4 | Aktuator | Motor DC Gearbox Kuning TT + Roda Ø65 mm | 2 | [Isi] |
-| 5 | Regulator Daya | Step-Down Buck Converter LM2596 (output 5.0V) | 1 | [Isi] |
-| 6 | Baterai | Baterai Li-Ion 2S 18650 (7.4V–8.4V) + Holder | 1 | [Isi] |
-| 7 | Saklar & PCB | Switch KCD1 + PCB Matrix 7×9 cm + Kabel Jumper | 1 set | [Isi] |
-| 8 | Sasis / Body | 3D Print PLA 3 Deck + 8× Standoff 55 mm | 1 set | [Isi] |
-| | **Total Biaya Riil** | | | **[Total]** |
+| 1 | Mikrokontroler | ESP32-S3 DevKitC-1 (44-pin) | 1 | 
+| 2 | Sensor IMU | MPU-6500 (I2C, `WHO_AM_I = 0x70`) | 1 |
+| 3 | Motor Driver | L298N Dual H-Bridge | 1 |
+| 4 | Aktuator | Motor DC Gearbox Kuning TT + Roda Ø65 mm | 2 | 
+| 5 | Regulator Daya | Step-Down Buck Converter LM2596 (output 5.0V) | 1 | 
+| 6 | Baterai | Baterai Li-Ion 2S 18650 (7.4V–8.4V) + Holder | 1 | 
+| 7 | Saklar & PCB | Switch KCD1 + PCB Matrix 7×9 cm + Kabel Jumper | 1 set | 
+| 8 | Sasis / Body | 3D Print PLA 3 Deck + 8× Standoff 55 mm | 1 set | 
+
 
 ---
 
