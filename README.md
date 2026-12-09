@@ -20,18 +20,22 @@ Self-Balancing Robot adalah sistem robot beroda dua (*inverted pendulum*) yang s
 
 ---
 
-## 3. Spesifikasi Hardware
+## 3. Spesifikasi Hardware dan Bill of Materials (BOM)
 
-| No | Komponen | Spesifikasi | Jumlah |
-| :-: | :--- | :--- | :-: |
-| 1 | Mikrokontroler | ESP32-S3 DevKitC-1 (44-pin) | 1 |
-| 2 | Sensor IMU | MPU-6500 (I2C, `WHO_AM_I = 0x70`) | 1 |
-| 3 | Motor Driver | L298N Dual H-Bridge | 1 |
-| 4 | Aktuator | Motor DC Gearbox Kuning TT + Roda Ø65 mm | 2 |
-| 5 | Regulator Daya | Step-Down Buck Converter LM2596 (output 5.0V) | 1 |
-| 6 | Baterai | Baterai Li-Ion 2S 18650 (7.4V–8.4V) + Holder | 1 |
-| 7 | Saklar & PCB | Switch KCD1 + PCB Matrix 7×9 cm + Kabel Jumper | 1 set |
-| 8 | Sasis / Body | 3D Print PLA 3 Deck + 8× Standoff 55 mm | 1 set |
+| No | Komponen | Spesifikasi | Jumlah | Estimasi Harga |
+| :-: | :--- | :--- | :-: | --: |
+| 1 | Mikrokontroler | ESP32-S3 DevKitC-1 (44-pin) | 1 | Rp - |
+| 2 | Sensor IMU | MPU-6500 (I2C, `WHO_AM_I = 0x70`) | 1 | Rp - |
+| 3 | Motor Driver | L298N Dual H-Bridge | 1 | Rp - |
+| 4 | Aktuator | Motor DC Gearbox Kuning TT + Roda Ø65 mm | 2 | Rp - |
+| 5 | Regulator Daya | Step-Down Buck Converter LM2596 (output 5.0V) | 1 | Rp 12.500 |
+| 6 | Baterai | Baterai Li-Ion 2S 18650 (7.4V–8.4V) + Holder | 3 | Rp 5.000 |
+| 7 | Saklar & PCB | Switch KCD1 + PCB Matrix 7×9 cm + Kabel Jumper | 1 set | Rp 32.000  |
+| 8 | Sasis / Body | 3D Print PLA 3 Deck + 8× Standoff 55 mm | 1 set | Rp 67.500 |
+| 9 | Spacer & Baut | Spacer 4cm, Mut Baut 10mm, dan Mur Baut 40mm | 1 set | Rp 14.200 |
+| 10 | Kapasitor Elektrolit | Elco 470µF / 16V atau 1000µF / 16V (Filter ripple motor) | 1 | Rp 500 |
+| 11 | Resistor | Resistor 4,7 kΩ | 5 | Rp 500 |
+| | | | **Total** | **Rp 122.200** |
 
 ---
 
