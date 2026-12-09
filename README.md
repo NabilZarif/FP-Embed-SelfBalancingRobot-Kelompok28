@@ -51,7 +51,6 @@ flowchart LR
     L298N --> M2["Motor Kanan TT"]
 ```
 
-*(Tambahkan file gambar ke folder `assets/`: `assets/blok_diagram.png`, `assets/wiring_skematik.png`, dan `assets/foto_robot.jpg`.)*
 
 ### 4.2 Tabel Pinout & Manajemen Daya
 Pemisahan jalur daya:
