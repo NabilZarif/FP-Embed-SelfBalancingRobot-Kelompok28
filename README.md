@@ -1,15 +1,14 @@
 # Final Project: Self-Balancing Robot (ESP32-S3 + MPU-6500)
 
-> **Kelompok:** [Nomor Kelompok]  
+> **Kelompok:** [28]  
 > **Mata Kuliah / Praktikum:** Sistem Tertanam — Lab B401
 
 ## 1. Identitas Kelompok
 | No | Nama Lengkap | NRP |
 | :-: | :--- | :--- |
-| 1 | [Nama Anggota 1] | [NRP 1] |
-| 2 | [Nama Anggota 2] | [NRP 2] |
-| 3 | [Nama Anggota 3] | [NRP 3] |
-
+| 1 | Elmira Araminta Tansy | 5024241099 |
+| 2 | Moh. Nabil Zarif Rofif | 5024241038 |
+| 3 | Muhammad Arifin Umasangadji | 5024241083 |
 ---
 
 ## 2. Latar Belakang & Tujuan
