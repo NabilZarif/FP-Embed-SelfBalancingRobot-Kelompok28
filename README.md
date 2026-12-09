@@ -35,7 +35,7 @@ Self-Balancing Robot adalah sistem robot beroda dua (*inverted pendulum*) yang s
 | 9 | Spacer & Baut | Spacer 4cm, Mut Baut 10mm, dan Mur Baut 40mm | 1 set | Rp 14.200 |
 | 10 | Kapasitor Elektrolit | Elco 470µF / 16V atau 1000µF / 16V (Filter ripple motor) | 1 | Rp 500 |
 | 11 | Resistor | Resistor 4,7 kΩ | 5 | Rp 500 |
-| | | | **Total** | **Rp 122.200** |
+| | | | **Total** | **Rp 132.200** |
 
 ---
 
