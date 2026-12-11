@@ -113,10 +113,49 @@ Dokumentasi ini berisi proses pengujian Self-Balancing Robot, meliputi:
 
 ---
 
+
 ## 7. Analisis Kendala & Evaluasi
-- **Deadzone motor & drop tegangan L298N pada baterai 2S:** Diatasi dengan pengukuran *deadzone* melalui `test/test_motor.cpp`, pemetaan kompensasi PWM di `include/motor_l298n.h`, serta menjaga baterai 2S terisi penuh sebelum pengujian agar LM2596 tidak *brownout*.
-- **Getaran mekanis & koneksi kabel:** Diatasi dengan menyolder rangkaian di PCB 7×9 cm dan membaut kencang modul MPU-6500.
-- **Keterbatasan lain & perbaikan:** [Isi kendala aktual yang ditemui saat perakitan & pengujian].
+
+Selama proses perakitan, pemrograman, dan pengujian Self-Balancing Robot, terdapat beberapa kendala yang memengaruhi proses pengembangan serta performa robot. Berikut merupakan kendala yang ditemukan beserta evaluasi dan solusi yang dilakukan.
+
+### 7.1 Analisis Kendala
+
+1. **Kesalahan Wiring**
+   - Pada tahap awal perakitan ditemukan kesalahan penyambungan kabel antara ESP32-S3, MPU-6500, dan motor driver L298N.
+   - Kesalahan wiring menyebabkan beberapa komponen tidak bekerja sesuai fungsinya.
+   - **Evaluasi:** Melakukan pengecekan ulang koneksi berdasarkan wiring diagram, memastikan kesesuaian pin, serta memeriksa sambungan VCC, GND, SDA, dan SCL sebelum sistem dijalankan.
+
+2. **Proses Tuning PID Membutuhkan Waktu Lama**
+   - Penentuan nilai Kp, Ki, dan Kd membutuhkan beberapa kali percobaan karena respons robot belum stabil pada pengaturan awal.
+   - Perubahan parameter PID memengaruhi respons motor dan kemampuan robot dalam mempertahankan keseimbangan.
+   - **Evaluasi:** Melakukan tuning secara bertahap dengan mengubah parameter satu per satu serta mengamati respons robot melalui Serial Monitor dan Serial Plotter.
+
+3. **Arah Rangkaian atau Putaran Motor Terbalik**
+   - Ditemukan ketidaksesuaian arah putaran motor terhadap arah koreksi yang dibutuhkan robot.
+   - Kondisi ini menyebabkan pergerakan motor tidak sesuai dengan respons kemiringan robot.
+   - **Evaluasi:** Melakukan pengujian motor kiri dan kanan secara terpisah, kemudian menyesuaikan konfigurasi arah putaran melalui parameter `INVERT_MOTOR_L/R` pada program.
+
+4. **Beberapa Komponen Mengalami Gangguan (Down)**
+   - Dalam proses pengujian, beberapa komponen mengalami gangguan sehingga sistem tidak selalu dapat bekerja secara konsisten.
+   - Hal ini menghambat proses pengujian dan membutuhkan pemeriksaan ulang terhadap kondisi komponen maupun koneksinya.
+   - **Evaluasi:** Melakukan pengecekan komponen secara bertahap, menguji setiap modul secara terpisah, serta memastikan suplai tegangan dan koneksi dalam kondisi baik sebelum pengujian keseluruhan sistem.
+
+5. **Distribusi Titik Berat Robot Tidak Seimbang**
+   - Susunan komponen pada setiap deck menyebabkan distribusi massa robot belum merata.
+   - Posisi titik berat yang kurang tepat memengaruhi kestabilan robot ketika mempertahankan posisi tegak.
+   - **Evaluasi:** Menata ulang posisi baterai dan komponen lainnya agar distribusi beban lebih merata serta memastikan pemasangan setiap komponen terpasang dengan kuat.
+
+6. **Biaya dan Keterbatasan Peralatan**
+   - Beberapa peralatan dan komponen pendukung memiliki harga yang relatif mahal sehingga meningkatkan kebutuhan biaya selama proses pengerjaan proyek.
+   - Keterbatasan ketersediaan peralatan juga dapat memperlambat proses perakitan dan pengujian.
+   - **Evaluasi:** Memanfaatkan peralatan laboratorium yang tersedia, menggunakan komponen secara efisien, serta melakukan perencanaan kebutuhan komponen dan anggaran sejak awal.
+
+### 7.2 Evaluasi Keseluruhan
+
+Berdasarkan proses pengerjaan proyek, keberhasilan pengembangan Self-Balancing Robot tidak hanya bergantung pada pemrograman, tetapi juga dipengaruhi oleh ketepatan wiring, kondisi komponen, konfigurasi arah motor, distribusi titik berat, dan proses tuning PID.
+
+Oleh karena itu, diperlukan pengujian secara bertahap mulai dari pemeriksaan hardware, pengujian motor, kalibrasi sensor MPU-6500, hingga penyesuaian parameter PID. Evaluasi tersebut menjadi dasar perbaikan agar robot dapat bekerja lebih stabil, responsif, dan mampu mempertahankan keseimbangan secara mandiri.
+
 
 ---
 
