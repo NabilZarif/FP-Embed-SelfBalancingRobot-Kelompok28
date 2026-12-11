@@ -159,6 +159,14 @@ Oleh karena itu, diperlukan pengujian secara bertahap mulai dari pemeriksaan har
 
 ---
 
-## 8. Kesimpulan & Video Demonstrasi
-- **Kesimpulan:** [Isi ringkasan pencapaian performa robot di lintasan].
-- **Link Video Demonstrasi:** [Tempel tautan Google Drive / YouTube video uji coba robot]
+## 8. Kesimpulan 
+- **Kesimpulan:** Berdasarkan proses perancangan, perakitan, implementasi, dan pengujian Final Project Self-Balancing Robot berbasis ESP32-S3 dan sensor MPU-6500, dapat disimpulkan bahwa proyek ini berhasil melalui tahap realisasi perangkat keras dan implementasi sistem kendali keseimbangan. Robot dirancang menggunakan dua motor DC sebagai aktuator, driver L298N sebagai pengendali motor, serta sensor MPU-6500 sebagai perangkat untuk membaca perubahan percepatan dan kecepatan sudut robot.
+
+Pada sisi perangkat lunak, sistem menggunakan metode **Complementary Filter** untuk menggabungkan data akselerometer dan giroskop dalam memperoleh estimasi sudut kemiringan (*pitch*). Selanjutnya, metode **PID Controller** digunakan untuk menghasilkan sinyal koreksi berdasarkan selisih antara sudut aktual dan setpoint agar motor dapat memberikan respons terhadap perubahan kemiringan robot. Sistem juga dilengkapi dengan kompensasi *deadzone* PWM untuk membantu mengatasi keterbatasan respons awal motor DC.
+
+Berdasarkan hasil konfigurasi dan tuning, diperoleh parameter kendali berupa Kp = 48, Ki = 18, Kd = 1,20, Kv = 12, dan Kt = -0,20, dengan nilai deadzone sebesar 35 PWM. Parameter tersebut digunakan sebagai konfigurasi pengendalian motor dalam proses pengujian robot.
+
+Selama pengerjaan proyek, ditemukan beberapa kendala, seperti kesalahan wiring, arah putaran motor yang terbalik, gangguan pada beberapa komponen, proses tuning PID yang membutuhkan waktu cukup lama, serta distribusi titik berat robot yang belum seimbang. Kendala tersebut menjadi bahan evaluasi untuk melakukan pemeriksaan rangkaian, penyesuaian konfigurasi motor, perbaikan mekanik, dan penyempurnaan parameter kendali.
+
+Secara keseluruhan, proyek ini memberikan pemahaman mengenai penerapan sistem kendali umpan balik tertutup, pengolahan data sensor IMU, penggunaan mikrokontroler ESP32-S3, serta integrasi perangkat keras dan perangkat lunak dalam sistem robotika. Pengembangan selanjutnya diperlukan untuk meningkatkan kestabilan robot, mengoptimalkan distribusi titik berat, dan menyempurnakan respons PID agar robot dapat mempertahankan posisi tegak secara mandiri serta mencapai seluruh Check Point pada lintasan Bunker/A108.
+.
