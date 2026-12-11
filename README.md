@@ -87,11 +87,12 @@ Pemisahan jalur daya:
 - Kontroler PID menghitung sinyal koreksi berdasarkan error sudut `pitch - (baseSetpoint + targetTilt)` dengan batas *anti-windup* pada komponen integral dan *safety cut-off* saat `|pitch| > 40°`.
 - Kompensasi *deadzone* memetakan output PID ke rentang `[deadzone..255]` agar roda langsung merespons pada sudut kecil.
 - **Parameter Akhir Hasil Tuning:**
-  - `Kp` = `[Isi hasil tuning]`
-  - `Ki` = `[Isi hasil tuning]`
-  - `Kd` = `[Isi hasil tuning]`
-  - `baseSetpoint` = `[Isi hasil kalibrasi]`°
-  - `deadzone` = `[Isi hasil test_motor]` PWM
+  - `Kp` = `[48]`
+  - `Ki` = `[18]`
+  - `Kd` = `[1,20]`
+  - `Kv` = `[12]`
+  - `Kt` = `[-0,20]`
+  - `deadzone` = `[35]` PW5
 
 ---
 
