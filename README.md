@@ -97,15 +97,18 @@ Pemisahan jalur daya:
 
 ## 6. Hasil Pengujian & Data Eksperimen
 
-### 6.1 Grafik Serial Plotter
-*(Jalankan firmware `robot`, ketik `t` di Serial Monitor untuk mengaktifkan mode plotter, lalu simpan tangkapan layar ke `assets/serial_plotter.png`.)*
+### 6.1 Dokumentasi Hasil Pengujian
 
-### 6.2 Tabel Pengujian Performa di Lintasan
-| Percobaan | Jarak Tempuh (m) | Waktu Tempuh (s) | Status (Berhasil / Jatuh) | Catatan |
-| :-: | :-: | :-: | :--- | :--- |
-| 1 | [Isi] | [Isi] | [Isi] | [Isi] |
-| 2 | [Isi] | [Isi] | [Isi] | [Isi] |
-| 3 | [Isi] | [Isi] | [Isi] | [Isi] |
+Dokumentasi ini berisi proses pengujian Self-Balancing Robot, meliputi:
+- Pengujian arah putaran motor kiri dan kanan.
+- Pengujian PWM motor untuk menentukan nilai minimum agar roda mulai berputar (deadzone).
+- Pengujian respons motor terhadap variasi nilai PWM.
+- Pengujian keseimbangan robot menggunakan sensor MPU-6500.
+- Pengujian sistem kendali PID dan pergerakan robot pada lintasan.
+
+**Link Dokumentasi Hasil Pengujian dan Video:**
+
+[Klik di sini untuk melihat dokumentasi pengujian Self-Balancing Robot](https://drive.google.com/drive/folders/1X8UT7ltNIBTyUzutm_OxOA6jTyxYw4d4?usp=drive_link)
 
 ---
 
