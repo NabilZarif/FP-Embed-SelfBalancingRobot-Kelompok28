@@ -109,7 +109,7 @@ Dokumentasi ini berisi proses pengujian Self-Balancing Robot, meliputi:
 
 **Link Dokumentasi Hasil Pengujian dan Video:**
 
-[Klik di sini untuk melihat dokumentasi pengujian Self-Balancing Robot](https://drive.google.com/drive/folders/1X8UT7ltNIBTyUzutm_OxOA6jTyxYw4d4?usp=drive_link)
+[Klik di sini untuk melihat dokumentasi pengujian Self-Balancing Robot](https://drive.google.com/drive/folders/1NndJfXxrJi5yicOWFsw4c1IpJfCZ2mmp?usp=drive_link)
 
 ---
 
